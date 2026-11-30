@@ -12,16 +12,16 @@ function pesanPaket(namaPaket, harga) {
         window.location.href = "kontak.html"; 
     }
 }
-
+ 
 // 2. Fungsi simulasi hitung estimasi biaya
 function hitungEstimasi () {
-    let PaketSelect = document.getElementById("pilihan-paket");
+    let paketSelect = document.getElementById("pilihan-paket");
     let addonSelect = document.getElementById("layanan-tambahan");
     let hasilText = document.getElementById("hasil-estimasi");
 
     // validasi pemilihan paket dasar
     if (!paketSelect.value) {
-        alert("Peringatan: Silakan pilih salah satu paker layanan terlebih dahulu!");
+        alert("Peringatan: Silakan pilih salah satu paket layanan terlebih dahulu!");
         return;
     }
 
